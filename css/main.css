@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background-color: #f5f5f5;
+  padding: 2rem;
+}
+
+h1 {
+  margin-bottom: 2rem;
+}
+
+.emojis {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.emoji {
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: white;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.icon {
+  font-size: 4rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.emoji h2 {
+  margin: 0;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 0.5rem;
+}
+
+.emoji p {
+  line-height: 1.5;
+}
+
+.emoji a {
+  background-color: #7b2cbf;
+  color: white;
+  text-decoration: none;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-top: auto;
+  display: block;
+}
